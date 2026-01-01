@@ -1,0 +1,37 @@
+body{
+    background-color: beige;
+}
+
+#number{
+    font-size: 25px;
+}
+h1{
+    font-family: cursive;
+    font-size: 50px;
+    color:#950714;
+}
+#box{
+    display:flex;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:30px
+
+}
+
+.buttons{
+   background-color: #82846D;
+   width:75px;
+   height:40px;
+   border-radius: 10px;
+
+}
+.buttons:hover{
+    scale:1.2;
+    background-color:  #950714;
+}
+#minibox{
+    display:flex;
+    gap:20px
+}
